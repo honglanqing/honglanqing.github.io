@@ -240,14 +240,16 @@
   <li><strong>Learning from feedback.</strong> We trained coding agents using test results as rewards. We’re studying whether lower pretraining loss translates into better performance on bug-fixing tasks after post-training.</li>
 </ul>
 
+<p><em>Our project blog is coming soon. We’ll share regular updates on our training methods, experiments, and results.</em></p>
+
 <h2 id="training-multimodal-large-language-models-on-ascend-npus-2025">Training Multimodal Large Language Models on Ascend NPUs (2025)</h2>
 
-<p>I led the training of <a href="https://huggingface.co/FreedomIntelligence/openPangu-VL-7B">openPangu-VL-7B</a> on Ascend NPUs, focusing on vision encoder design, multimodal data, and stability over long training runs.</p>
+<p>I led the training of <a href="https://huggingface.co/openpangu/openPangu-VL-7B/blob/main/doc/technical_report.pdf">openPangu-VL-7B</a> on Ascend NPUs, focusing on vision encoder design, multimodal data, and stability over long training runs.</p>
 
 <ul>
   <li><strong>Vision encoder.</strong> We designed openPangu-ViT with both windowed and full attention, tailored its layer dimensions to Ascend, and trained it from scratch. At comparable accuracy, it delivered about 15% higher inference throughput than the Qwen2.5-VL vision encoder on Ascend.</li>
   <li><strong>Multimodal data.</strong> We curated roughly 500 million image–caption pairs, extracted text from documents, and generated examples for chart interpretation and mathematical reasoning.</li>
-  <li><strong>Training stability.</strong> We packed samples offline and balanced workloads across NPUs by image resolution. Joint pretraining ran for about 3.2 trillion tokens without loss spikes or rollbacks. <a href="https://huggingface.co/FreedomIntelligence/openPangu-VL-7B/blob/main/doc/technical_report.pdf">Technical report</a></li>
+  <li><strong>Training stability.</strong> We packed samples offline and balanced workloads across NPUs by image resolution. Joint pretraining ran for about 3.2 trillion tokens without loss spikes or rollbacks.</li>
 </ul>
 
 <h2 id="omni-modal-large-language-model-2024">Omni-Modal Language Modeling with EMOVA (2024)</h2>
